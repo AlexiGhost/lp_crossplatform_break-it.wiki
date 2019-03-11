@@ -5,5 +5,9 @@ Ionic est un framework basé initialement sur AngularJS et Apache Cordova,il per
 Il faut installer NodeJS et installer Ionic avec Cordova. Ensuite il suffit de créer un nouveau projet, de nouvelles pages et d'y insérer les composants nécessaire pour avoir l'affichage souhaité. Plus d'info [ICI](https://ionicframework.com/docs/intro)
 ## La version faite avec Ionic de notre projet
 - Le code est [ICI](https://github.com/AlexiGhost/lp_crossplatform_break-it/tree/master/ionic/break-it)
+- Il faut cloner le projet
+- Aller dans le répertoire ionic/break_it
+- Faire ionic serve (pour avoir la version web)
+- Faire ionic cordova run android (pour avoir la version android)
 ## Conclusion
 Pour notre projet, Ionic n'est pas la meilleure solution, bien qu'il permet d'utiliser les fonctionnalités native, il est difficile de créer des objets 3D et de les manipuler facilement et rapidement.
