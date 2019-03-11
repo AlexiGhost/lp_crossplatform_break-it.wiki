@@ -9,6 +9,7 @@ Il suffit de créer un site web standard(html, CSS, javascript), et d'y ajouter 
 *  L'orientation par défaut de l'application Web
 *  La couleur de base de l'application, cette couleur sera appliquée sur la bar d'état des smartphones et tablettes compatibles.
 Et également un service workers, qui est un ficher javascript, et qui permet de rendre l'application disponible hors connexion avec l'utilisation de caches, et qui permet d'utiliser les fonctionnalités natives du périphérique.
+Plus d'info [ICI](https://developers.google.com/web/progressive-web-apps/)
 ## La version PWA de notre projet
 Disponible [ICI](https://alexighost.github.io/lp_crossplatform_break-it/)
 ## Conclusion
