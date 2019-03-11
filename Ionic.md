@@ -6,7 +6,7 @@ Il faut installer NodeJS et installer Ionic avec Cordova. Ensuite il suffit de c
 ## La version faite avec Ionic de notre projet
 - Le code est [ICI](https://github.com/AlexiGhost/lp_crossplatform_break-it/tree/master/ionic/break-it)
 - Il faut cloner le projet
-- Aller dans le répertoire ionic/break_it
+- Aller dans le répertoire ionic/break-it
 - Faire ionic serve (pour avoir la version web)
 - Faire ionic cordova run android (pour avoir la version android)
 ## Conclusion
