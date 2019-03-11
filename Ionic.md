@@ -10,6 +10,5 @@ Il faut installer NodeJS et installer Ionic avec Cordova. Ensuite il suffit de c
   - Aller dans le répertoire ionic/break-it
   - Faire ionic serve (pour avoir la version web)
   - Faire ionic cordova run android (pour avoir la version android)
-- Le .apk a installer sur un périphérique Android est disponible [ICI](https://github.com/AlexiGhost/lp_crossplatform_break-it/wiki/Ionic/)
 ## Conclusion
 Pour notre projet, Ionic n'est pas la meilleure solution, bien qu'il permet d'utiliser les fonctionnalités native, il est difficile de créer des objets 3D et de les manipuler facilement et rapidement.
