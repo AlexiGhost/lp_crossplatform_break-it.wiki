@@ -2,11 +2,13 @@
 ## React Native : Qu'est ce que c'est ?
 
 ## Comment ça fonctionne ?
-
+Plus d'info [ICI](https://facebook.github.io/react-native/docs/getting-started)
 ## La version faite avec React Native de notre projet
 - Le code est [ICI](https://github.com/AlexiGhost/lp_crossplatform_break-it/tree/master/react-native/break-it)
-- Pour tester l'application il faut: 
+- Pour tester l'application il faut:
+  - Installer node et react native (voir le lien dans la partie "Comment ça fonctionne ?") 
   - Cloner le projet
   - Aller dans le répertoire react-native/break-it
+  - Faire npm start (ou expo start)
 ## Conclusion
 Pour notre projet, React Native n'est pas la meilleure solution, bien qu'il permet d'utiliser les fonctionnalités native, il est difficile de créer des objets 3D et de les manipuler facilement et rapidement.
