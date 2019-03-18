@@ -1,6 +1,6 @@
 # React Native
 ## React Native : Qu'est ce que c'est ?
-React Native est un framework qui permet de construire des applications mobiles avec seulement du JavaScript. Il utilise le même design que React et permet de créer des interfaces mobiles avec différents composants.
+React Native est un framework qui permet de construire des applications mobiles hybrides avec seulement du JavaScript. Il utilise le même design que React et permet de créer des interfaces mobiles avec différents composants.
 L'application construite avec React Native n'est pas une simple application web car le framework utilise les mêmes fonctionnement que les applications Android et IOS mais en utilisant JavaScript et React.
 ## Comment ça fonctionne ?
 Il faut installer NodeJS et installer react native. Ensuite il suffit de créer un nouveau projet, de nouveaux composants nécessaire pour avoir l'affichage souhaité.
