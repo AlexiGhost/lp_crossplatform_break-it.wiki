@@ -13,4 +13,4 @@ Plus d'info [ICI](https://facebook.github.io/react-native/docs/getting-started)
   - Aller dans le répertoire react-native/break-it
   - Faire npm start (ou expo start)
 ## Conclusion
-Pour notre projet, React Native n'est pas la meilleure solution, bien qu'il permet d'utiliser les fonctionnalités native, il est difficile de créer des objets 3D et de les manipuler facilement et rapidement.
+Pour notre projet, React Native n'est pas la meilleure solution, bien qu'il permet d'utiliser les fonctionnalités native, il est difficile de créer des objets 3D et de les manipuler facilement et rapidement. React Native est plus utilisé pour créer des applications disponible sur différentes plateformes avec des fonctionnalités, design différents selon les plateformes.
