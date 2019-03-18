@@ -1,8 +1,8 @@
-# Progressive Web App(PWA)
+# Progressive Web App (PWA)
 ## Qu'est ce qu'une PWA ?
-Une progressive Web App(PWA) est une application Web qui utilise les dernières technologies du Web pour permettre à l'utilisateur d'avoir une application disponible sur toute les plateformes sans passer par les différents stores, installer sur l'écran d'accueil de son périphérique, et utilisant des fonctionnalités de son périphérique comme la caméra, le GPS, les notifications, ect..
+Une progressive Web App (PWA) est une application Web qui utilise les dernières technologies du Web pour permettre à l'utilisateur d'avoir une application disponible sur toute les plateformes sans passer par les différents stores, installer sur l'écran d'accueil de son périphérique, et utilisant des fonctionnalités de son périphérique comme la caméra, le GPS, les notifications, etc..
 ## Comment ça fonctionne ?
-Il suffit de créer un site web standard(html, CSS, javascript), et d'y ajouter un fichier manifest.json qui reprend:
+Il suffit de créer un site web standard (html, CSS, javascript), et d'y ajouter un fichier manifest.json qui reprend:
 *  Le nom de l'application Web
 *  Liens vers les icônes d'application Web ou les objets d'image
 *  L'URL préférée pour lancer ou ouvrir l'application Web
